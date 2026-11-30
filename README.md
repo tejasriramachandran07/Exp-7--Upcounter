@@ -20,11 +20,13 @@ else count <= count;                // holds present value
 
 ## Design / RTL Program
 
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 100752" src="https://github.com/user-attachments/assets/bc851514-1d4d-4bd0-aae9-e6c406505eda" />
 
 
 ## Testbench Program
 
 
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 100927" src="https://github.com/user-attachments/assets/13f98a4e-5194-4d32-b605-c139fa5e626c" />
 
 
 ## Operation / Truth Table
@@ -89,6 +91,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 102248" src="https://github.com/user-attachments/assets/1b4cebff-13ee-4dcf-9ef1-d39612b1aa71" />
 
 
 ## Viva-Voce Questions
